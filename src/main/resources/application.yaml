@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/store?createDatabaseIfNotExist=true
+    username: root
+    password: root
+  application:
+    name: store
+stripe:
+  apiUrl: https://api.stipe.com
+  timeout: 1000
+  enabled: true
+  supported-currencies: USD, ERU, INR
+payment-gateway: paypal
